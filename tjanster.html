@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tjänster — Svecta AB</title>
+  <meta name="description" content="Utforska Svecta AB:s tjänster inom projektering, bygglovshandlingar, tekniska ritningar, fastighetsutveckling, projektledning, teknisk dokumentation, digitalisering och verksamhetsutveckling.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#huvudinnehall">Hoppa till huvudinnehåll</a>
+
+  <!-- Header -->
+  <header class="site-header site-header--solid">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Svecta AB startsida">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0E1722"/>
+          <path d="M18 22.5L32 14.5L46 22.5V30.5L32 22.5L24.5 26.8L46 39V47L32 55L18 47V39L32 47L39.5 42.7L18 30.5V22.5Z" fill="#F7F6F2"/>
+          <circle cx="46" cy="18" r="4" fill="#C0703B"/>
+        </svg>
+        <span class="brand-text">
+          <span>SVECTA</span>
+          <span class="brand-sub">Bygg &amp; Digital</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Huvudmeny">
+        <a class="nav-link" href="index.html">Startsida</a>
+        <a class="nav-link" href="tjanster.html" aria-current="page">Tjänster</a>
+        <a class="nav-link" href="om-oss.html">Om oss</a>
+        <a class="nav-link" href="kontakt.html">Kontakt</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--warm btn--sm" href="kontakt.html">
+          Ställ en fråga
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobilmeny" aria-label="Öppna meny">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobilmeny" data-mobile-menu aria-hidden="true">
+    <nav class="mobile-menu-links" aria-label="Mobilmeny">
+      <a class="mobile-menu-link" href="index.html">Startsida</a>
+      <a class="mobile-menu-link" href="tjanster.html" aria-current="page">Tjänster</a>
+      <a class="mobile-menu-link" href="om-oss.html">Om oss</a>
+      <a class="mobile-menu-link" href="kontakt.html">Kontakt</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a class="btn btn--warm" href="kontakt.html">Kontakta oss</a>
+      <p style="font-size:0.88rem;color:#9FB0C3;">Svecta AB — Projektering, fastighetsutveckling &amp; digitalisering</p>
+    </div>
+  </div>
+
+  <main id="huvudinnehall">
+    <!-- Page Hero -->
+    <section class="page-hero blueprint-grid">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Startsida</a>
+          <span>/</span>
+          <span>Tjänster</span>
+        </div>
+        <h1 class="page-hero-title">Våra tjänster inom bygg, fastighet &amp; digitalisering</h1>
+        <p class="page-hero-lead">
+          Vi erbjuder både avgränsade specialistuppdrag och sammanhållna leveranser — anpassade efter projektets skede, kravbild och verksamhetens mål.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Catalog -->
+    <section class="section">
+      <div class="container">
+        <!-- Interactive Category Filter -->
+        <div class="filter-bar" role="group" aria-label="Filtrera tjänsteområden">
+          <button class="filter-btn is-active" type="button" data-filter-btn="alla" aria-pressed="true">Alla tjänster (10)</button>
+          <button class="filter-btn" type="button" data-filter-btn="bygg" aria-pressed="false">Bygg, Installation &amp; Fastighet (6)</button>
+          <button class="filter-btn" type="button" data-filter-btn="digitalisering" aria-pressed="false">Digitalisering &amp; Utveckling (4)</button>
+        </div>
+
+        <!-- Group 1: Bygg, Installation & Fastighet -->
+        <div class="service-group" id="bygg" data-service-group="bygg">
+          <div class="service-group-head" data-reveal>
+            <div>
+              <span class="eyebrow">Affärsområde 01</span>
+              <h2 class="section-title" style="margin-bottom:6px;">Bygg-, installations- &amp; fastighetssektorn</h2>
+              <p class="section-lead">Tekniskt stöd, ritningsproduktion och ledning genom hela bygg- och fastighetsprocessen.</p>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <!-- 1. Projektering -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                  </div>
+                  <span class="service-code">BIF-01</span>
+                </div>
+                <h3>Projektering</h3>
+                <p>
+                  Strukturerad bygg- och installationsprojektering som ger tydliga, samordnade och byggbara underlag för kalkyl, upphandling och produktion.
+                </p>
+                <ul class="service-deliverables">
+                  <li>System- och bygghandlingsprojektering</li>
+                  <li>Teknisk samordning mellan discipliner</li>
+                  <li>Genomtänkta lösningar för drift &amp; ekonomi</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Projektering%20%26%20tekniska%20ritningar">
+                Fråga om projektering
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+
+            <!-- 2. Bygglovshandlingar -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon card-icon--warm" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg>
+                  </div>
+                  <span class="service-code">BIF-02</span>
+                </div>
+                <h3>Bygglovshandlingar</h3>
+                <p>
+                  Kompletta och fackmannamässigt utformade bygglovs- och bygganmälanshandlingar för nybyggnad, tillbyggnad och ändrad användning.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Plan-, fasad-, sektions- och situationsplaner</li>
+                  <li>Anpassning efter detaljplan och PBL-krav</li>
+                  <li>Stöd vid dialog och komplettering med kommunen</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Bygglovshandlingar">
+                Fråga om bygglovshandlingar
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+
+            <!-- 3. Tekniska ritningar -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg>
+                  </div>
+                  <span class="service-code">BIF-03</span>
+                </div>
+                <h3>Tekniska ritningar</h3>
+                <p>
+                  Noggranna CAD- och BIM-ritningar för bygg, installation och förvaltning — tydligt strukturerade enligt gällande svensk standard.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Detalj- och konstruktionsunderlag</li>
+                  <li>Installations- och översiktsritningar</li>
+                  <li>Uppdatering och digitalisering av relationsritningar</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Projektering%20%26%20tekniska%20ritningar">
+                Fråga om tekniska ritningar
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+
+            <!-- 4. Fastighetsutveckling -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon card-icon--warm" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>
+                  </div>
+                  <span class="service-code">BIF-04</span>
+                </div>
+                <h3>Fastighetsutveckling</h3>
+                <p>
+                  Vi hjälper fastighetsägare att identifiera och förverkliga outnyttjad potential genom förstudier, volymstudier och strukturerad utvecklingsplanering.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Tidiga förstudier &amp; potentialanalyser</li>
+                  <li>Ombyggnads-, lokal- och förtätningsförslag</li>
+                  <li>Beslutsunderlag för långsiktigt fastighetsvärde</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Fastighetsutveckling%20%26%20projektledning">
+                Fråga om fastighetsutveckling
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+
+            <!-- 5. Projektledning -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+                  </div>
+                  <span class="service-code">BIF-05</span>
+                </div>
+                <h3>Projektledning</h3>
+                <p>
+                  Trygg och målstyrd ledning av bygg- och installationsprojekt där vi håller ihop tidplan, budget, leverantörer och kvalitet.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Tid-, kostnads- och riskstyrning</li>
+                  <li>Samordning av konsulter och entreprenörer</li>
+                  <li>Tydlig rapportering från start till slutbesiktning</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Fastighetsutveckling%20%26%20projektledning">
+                Fråga om projektledning
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+
+            <!-- 6. Teknisk dokumentation -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon card-icon--warm" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+                  </div>
+                  <span class="service-code">BIF-06</span>
+                </div>
+                <h3>Teknisk dokumentation</h3>
+                <p>
+                  Strukturerad och spårbar dokumentation som skapar ordning vid överlämning, drift, underhåll och framtida ombyggnationer.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Drift- och skötselinstruktioner (DoU)</li>
+                  <li>Tekniska beskrivningar &amp; relationshandlingar</li>
+                  <li>Struktur för digital förvaltningsdokumentation</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Teknisk%20dokumentation">
+                Fråga om teknisk dokumentation
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Group 2: Digitalisering & Verksamhetsutveckling -->
+        <div class="service-group" id="digitalisering" data-service-group="digitalisering">
+          <div class="service-group-head" data-reveal>
+            <div>
+              <span class="eyebrow">Affärsområde 02</span>
+              <h2 class="section-title" style="margin-bottom:6px;">Digitalisering &amp; verksamhetsutveckling</h2>
+              <p class="section-lead">Praktisk utveckling av arbetssätt, processer och digitala lösningar som skapar mätbar nytta.</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <!-- 7. Digitalisering -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+                  </div>
+                  <span class="service-code">DIG-01</span>
+                </div>
+                <h3>Digitalisering</h3>
+                <p>
+                  Vi hjälper organisationer att ta steget från manuella och splittrade rutiner till sammanhängande digitala arbetsflöden och strukturerad informationshantering.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Nulägesanalys och digital färdplan</li>
+                  <li>Införande och anpassning av digitala verktyg</li>
+                  <li>Digital dokument- och ärendehantering</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Digitalisering%20%26%20processutveckling">
+                Fråga om digitalisering
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+
+            <!-- 8. Verksamhetsutveckling -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon card-icon--warm" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                  </div>
+                  <span class="service-code">DIG-02</span>
+                </div>
+                <h3>Verksamhetsutveckling</h3>
+                <p>
+                  Stöd i att vässa erbjudande, struktur och ledning för att skala verksamheten hållbart — med tydliga mål, roller och uppföljning.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Strategisk utveckling &amp; målstyrning</li>
+                  <li>Roller, ansvarsfördelning och samarbetsmodeller</li>
+                  <li>Beslutsstöd och nyckeltal för ökad lönsamhet</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Digitalisering%20%26%20processutveckling">
+                Fråga om verksamhetsutveckling
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+
+            <!-- 9. Processutveckling -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><path d="M11 18H8a2 2 0 0 1-2-2V9"/></svg>
+                  </div>
+                  <span class="service-code">DIG-03</span>
+                </div>
+                <h3>Processutveckling</h3>
+                <p>
+                  Vi kartlägger era nuvarande arbetsflöden, identifierar flaskhalsar och skapar tydliga, repeterbara processer som höjer kvaliteten i varje leverans.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Processkartläggning och flödesoptimering</li>
+                  <li>Standardisering av projekt- och leveransprocesser</li>
+                  <li>Minskade ledtider och färre överlämningsfel</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Digitalisering%20%26%20processutveckling">
+                Fråga om processutveckling
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+
+            <!-- 10. Digitala tjänster -->
+            <article class="service-card" data-reveal>
+              <div>
+                <div class="service-card-top">
+                  <div class="card-icon card-icon--warm" style="margin-bottom:0;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/><path d="M19 3v4"/><path d="M21 5h-4"/></svg>
+                  </div>
+                  <span class="service-code">DIG-04</span>
+                </div>
+                <h3>Digitala tjänster</h3>
+                <p>
+                  Utformning, paketering och förverkligande av skräddarsydda digitala tjänster och kundnära lösningar som skapar nytt värde för både medarbetare och kunder.
+                </p>
+                <ul class="service-deliverables">
+                  <li>Koncept, kravbild &amp; tjänstedesign</li>
+                  <li>Digitala verktyg, portaler och kundflöden</li>
+                  <li>Införande, förvaltning och löpande vidareutveckling</li>
+                </ul>
+              </div>
+              <a class="service-card-link" href="kontakt.html?amne=Digitala%20tj%C3%A4nster">
+                Fråga om digitala tjänster
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="cta-box blueprint-grid" data-reveal>
+          <div>
+            <span class="eyebrow">Skräddarsytt upplägg</span>
+            <h2>Osäker på vilken tjänst som passar ditt behov?</h2>
+            <p>
+              Beskriv kort din situation eller ditt kommande projekt så hjälper vi dig att hitta rätt omfattning och nästa steg.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--warm" href="kontakt.html">
+              Skicka en förfrågan
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" style="color:#FFFFFF;">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="#162333"/>
+              <path d="M18 22.5L32 14.5L46 22.5V30.5L32 22.5L24.5 26.8L46 39V47L32 55L18 47V39L32 47L39.5 42.7L18 30.5V22.5Z" fill="#F7F6F2"/>
+              <circle cx="46" cy="18" r="4" fill="#C0703B"/>
+            </svg>
+            <span class="brand-text">
+              <span>SVECTA</span>
+              <span class="brand-sub">Bygg &amp; Digital</span>
+            </span>
+          </a>
+          <p>
+            Svecta AB verkar inom bygg-, installations- och fastighetssektorn samt inom digitalisering, verksamhets- och processutveckling.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigering</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Startsida</a></li>
+            <li><a href="tjanster.html">Tjänster</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Tjänsteområden</h3>
+          <ul class="footer-links">
+            <li><a href="tjanster.html#bygg">Projektering &amp; Ritningar</a></li>
+            <li><a href="tjanster.html#bygg">Bygglovshandlingar</a></li>
+            <li><a href="tjanster.html#bygg">Fastighetsutveckling &amp; Projektledning</a></li>
+            <li><a href="tjanster.html#digitalisering">Digitalisering &amp; Processutveckling</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Kontakt</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:info@svecta.se">info@svecta.se</a></li>
+            <li><a href="kontakt.html">Skicka en förfrågan &rarr;</a></li>
+            <li>Sverige</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Svecta AB. Alla rättigheter förbehållna.</span>
+        <span>Projektering · Fastighetsutveckling · Digitalisering</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
